@@ -3,7 +3,7 @@
 **U.S. Army veteran · IT operations lead · Defensive cybersecurity builder · Creator of CCC-LIVE-CYBERVERSE**  
 Austin, Texas · Open to remote SOC Analyst I, IT support, and paid defensive documentation work
 
-[See my best work](https://github.com/ced213gcg-design/cyber-operations-portfolio#start-here) · [CCC SOC Lab](https://github.com/ced213gcg-design/ccc-soc-lab-portfolio) · [LinkedIn](https://www.linkedin.com/in/CedrickGreen) · [Handshake](https://app.joinhandshake.com/profiles/s7gnh2) · [Work inquiries](mailto:ccclivecyberverse@gmail.com)
+[See my best work](https://github.com/ced213gcg-design/cyber-operations-portfolio#start-here) · [CCC SOC Lab](https://github.com/ced213gcg-design/ccc-soc-lab-portfolio) · [LinkedIn](https://www.linkedin.com/in/cedrickgreenatx213cyber/) · [Handshake](https://app.joinhandshake.com/profiles/s7gnh2) · [Work inquiries](mailto:ccclivecyberverse@gmail.com)
 
 ## From Army fire direction to cyber defense
 
@@ -28,6 +28,7 @@ The cybersecurity case studies are educational or authorized lab work. My produc
 ## Education, training and community
 
 - **University of Phoenix:** Cybersecurity studies. My résumé lists National Society of Leadership and Success (NSLS) membership.
+- **University of Phoenix badge:** [Web Attacks & Defense](https://www.credly.com/badges/8ae60842-9c04-4a6a-ac64-24a7e9396407/linked_in).
 - **Professional development:** Eight documented course completions in incident response, Linux hardening, network and operating system security, application security, and broader cybersecurity practice. [See course titles and dates](TRAINING.md).
 - **GitHub achievement:** [Pull Shark](https://github.com/ced213gcg-design?achievement=pull-shark&tab=achievements), visible on my GitHub profile.
 - **Handshake achievement:** AI Project Builder badge, shown on my [Handshake profile](https://app.joinhandshake.com/profiles/s7gnh2).
