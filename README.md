@@ -3,7 +3,7 @@
 **U.S. Army veteran · IT operations lead · Defensive cybersecurity builder · Creator of CCC-LIVE-CYBERVERSE**  
 Austin, Texas · Open to remote SOC Analyst I, IT support, and paid defensive documentation work
 
-[See my best work](https://github.com/ced213gcg-design/cyber-operations-portfolio#start-here) · [CCC SOC Lab](https://github.com/ced213gcg-design/ccc-soc-lab-portfolio) · [LinkedIn](https://www.linkedin.com/in/CedrickGreen) · [Work inquiries](mailto:ccclivecyberverse@gmail.com)
+[See my best work](https://github.com/ced213gcg-design/cyber-operations-portfolio#start-here) · [CCC SOC Lab](https://github.com/ced213gcg-design/ccc-soc-lab-portfolio) · [LinkedIn](https://www.linkedin.com/in/CedrickGreen) · [Handshake](https://app.joinhandshake.com/profiles/s7gnh2) · [Work inquiries](mailto:ccclivecyberverse@gmail.com)
 
 ## From Army fire direction to cyber defense
 
@@ -30,6 +30,7 @@ The cybersecurity case studies are educational or authorized lab work. My produc
 - **University of Phoenix:** Cybersecurity studies. My résumé lists National Society of Leadership and Success (NSLS) membership.
 - **Professional development:** Eight documented course completions in incident response, Linux hardening, network and operating system security, application security, and broader cybersecurity practice. [See course titles and dates](TRAINING.md).
 - **GitHub achievement:** [Pull Shark](https://github.com/ced213gcg-design?achievement=pull-shark&tab=achievements), visible on my GitHub profile.
+- **Handshake achievement:** AI Project Builder badge, shown on my [Handshake profile](https://app.joinhandshake.com/profiles/s7gnh2).
 - **Community:** My résumé records mentoring with Jr JAG at Austin LBJ Early College, with a focus on introductory cybersecurity, financial literacy, and practical development. It also records involvement with the Northeastern Foundation.
 
 I’m a Black father who grew up in the city, served through war, and learned how to build a way forward when the path wasn’t laid out for me. My faith in the Creator is at the center of why I build: I want technology to protect people, help them learn, and give my family and community more room to thrive. I study across disciplines, from etymology and esoteric traditions to blockchain and the history of eugenics and the risks of algorithmic bias. That curiosity shows up in the questions I ask: Who benefits from the system? Who could be harmed? What evidence would make me change my mind?
