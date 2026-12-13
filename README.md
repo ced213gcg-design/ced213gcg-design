@@ -1,106 +1,40 @@
-<h1 align="center">Cedrick Green</h1>
+# Cedrick Green
 
-<p align="center">
-  <b>Cybersecurity • SOC Operations • Network Defense • Systems Operations</b>
-</p>
+**U.S. Army veteran · IT operations lead · Defensive cybersecurity builder · Creator of CCC-LIVE-CYBERVERSE**  
+Austin, Texas · Open to remote SOC Analyst I, IT support, and paid defensive documentation work
 
-<p align="center">
-  U.S. Army Veteran • University of Phoenix Cybersecurity Student • Defensive Security • Authorized Lab Execution
-</p>
+[See my best work](https://github.com/ced213gcg-design/cyber-operations-portfolio#start-here) · [CCC SOC Lab](https://github.com/ced213gcg-design/ccc-soc-lab-portfolio) · [LinkedIn](https://www.linkedin.com/in/CedrickGreen) · [Work inquiries](mailto:ccclivecyberverse@gmail.com)
 
-<p align="center">
-  <a href="https://github.com/ced213gcg-design?tab=repositories">
-    <img src="https://img.shields.io/badge/GitHub-Portfolio-black?style=for-the-badge&logo=github" alt="GitHub Portfolio"/>
-  </a>
-  <a href="https://www.linkedin.com/in/CedrickGreen">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
-  </a>
-</p>
+## From Army fire direction to cyber defense
 
----
+I’m Cedrick Green, an Austin-born father, U.S. Army veteran, and hands-on technical operator. My love for computers started in the Army. I served as a **13P Fire Direction Specialist** and spent two years in Iraq, where I served as a corporal. Working directly with mission-critical systems taught me to troubleshoot under pressure, communicate clearly across a team, and verify my work when someone else was depending on it. It also taught me to take responsibility for the consequences of a decision, especially when safety is at stake.
 
-## Professional Focus
+I carried that discipline into manufacturing and IT. At **Emerald Cloud Labs**, I led day-to-day IT operations, troubleshooting and recovery across more than ten technical systems. I wrote operating procedures and runbooks so the next person could pick up where I left off. At **Tesla**, I led production work and helped train teammates. At **GD4 Tech**, I tested microcomputer and electronic systems, recorded pass/fail evidence, and flagged exceptions. At **NXP** and **Applied Materials**, I maintained, assembled, and tested semiconductor equipment against documented standards. My path from the shop floor to IT operations taught me to look for the root cause, make the fix explainable, and leave behind a better handoff.
 
-I am building toward SOC / cybersecurity analyst work through structured lab execution, technical operations experience, university study, and recruiter-verifiable GitHub evidence.
+## What I’m building: CCC-LIVE-CYBERVERSE
 
-Current focus:
-- alert triage and investigation
-- authentication/log analysis
-- incident-response reasoning
-- threat hunting and hypothesis development
-- network scanning and exposure review
-- Linux / Windows operational support
-- evidence-driven technical documentation
-- cybersecurity automation development
+I started **CCC-LIVE-CYBERVERSE INTELL** to bring human judgment and fast-moving technology into a better balance. I use an isolated home lab to practice how defenders review security alerts, investigate suspicious sign-ins, document incidents, and build recovery procedures. The public portfolio shows what I can substantiate: when you open a case study, you can see the question, the evidence, the recommendation, and the limits of the exercise. My approach is to check scope, check function, and check the final evidence before I call the work done.
 
----
+| Start here | What you’ll see |
+| --- | --- |
+| [Authentication log analysis](https://github.com/ced213gcg-design/cyber-operations-portfolio/blob/main/reports/log_analysis_lab.md) | How I review failed sign-ins and look for a later successful login before deciding whether to escalate. |
+| [SOC investigation](https://github.com/ced213gcg-design/cyber-operations-portfolio/blob/main/reports/soc_investigation_lab.md) | A worked scenario that turns a suspicious login into investigation notes and recommendations. |
+| [Incident response exercise](https://github.com/ced213gcg-design/cyber-operations-portfolio/blob/main/reports/incident_response_lab.md) | How I organize evidence, proposed containment, and recovery steps for a simulated workstation incident. |
+| [Threat-hunting exercise](https://github.com/ced213gcg-design/cyber-operations-portfolio/blob/main/reports/threat_hunting_lab.md) | A hypothesis about unusual authentication, the evidence I’d look for, and what to check before drawing a conclusion. |
+| [CCC SOC Lab Portfolio](https://github.com/ced213gcg-design/ccc-soc-lab-portfolio) | Lab architecture, evidence standards, and a clear split between published work and development. |
 
-## Verified Public Evidence
+The cybersecurity case studies are educational or authorized lab work. My production experience is in IT operations, technical support, testing, and manufacturing.
 
-| Area | Public artifact |
-|---|---|
-| SOC investigation | [SOC Investigation Lab](https://github.com/ced213gcg-design/cyber-operations-portfolio/blob/main/reports/soc_investigation_lab.md) |
-| Security log analysis | [Security Log Analysis Lab](https://github.com/ced213gcg-design/cyber-operations-portfolio/blob/main/reports/log_analysis_lab.md) |
-| Incident response | [Incident Response Lab](https://github.com/ced213gcg-design/cyber-operations-portfolio/blob/main/reports/incident_response_lab.md) |
-| Threat hunting | [Threat Hunting Lab](https://github.com/ced213gcg-design/cyber-operations-portfolio/blob/main/reports/threat_hunting_lab.md) |
-| Network scanning | [Nmap Scan Artifact](https://github.com/ced213gcg-design/cyber-operations-portfolio/blob/main/scans/nmap_scan1.txt) |
-| Service enumeration | [Nmap Service Scan](https://github.com/ced213gcg-design/cyber-operations-portfolio/blob/main/scans/service_scan1.txt) |
-| Host discovery | [Host Discovery Artifact](https://github.com/ced213gcg-design/cyber-operations-portfolio/blob/main/network_scans/host_discovery1.txt) |
-| Lab index | [Completed Artifact Index](https://github.com/ced213gcg-design/cyber-operations-portfolio/blob/main/reports/lab_index.md) |
+## Education, training and community
 
-These artifacts document authorized educational/lab work. They are not represented as production SOC employment.
+- **University of Phoenix:** Cybersecurity studies. My résumé lists National Society of Leadership and Success (NSLS) membership.
+- **Professional development:** Eight documented course completions in incident response, Linux hardening, network and operating system security, application security, and broader cybersecurity practice. [See course titles and dates](TRAINING.md).
+- **Community:** My résumé records mentoring with Jr JAG at Austin LBJ Early College, with a focus on introductory cybersecurity, financial literacy, and practical development. It also records involvement with the Northeastern Foundation.
 
----
+I’m a Black father who grew up in the city, served through war, and learned how to build a way forward when the path wasn’t laid out for me. My faith in the Creator is at the center of why I build: I want technology to protect people, help them learn, and give my family and community more room to thrive. I study across disciplines, from etymology and esoteric traditions to blockchain and the history of eugenics and algorithmic bias. That curiosity shows up in the questions I ask: Who benefits from the system? Who could be harmed? What evidence would make me change my mind?
 
-## Featured Repositories
+## Work with me
 
-### [CCC SOC Lab Portfolio](https://github.com/ced213gcg-design/ccc-soc-lab-portfolio)
-Evidence-driven lab architecture, security-operations planning, authorized red/blue lab lineage, and sanitized portfolio development.
+I’m looking for **remote, paid work** in entry-level SOC, help desk or IT operations. I’m also available for defined defensive projects: recovery runbooks, support knowledge bases, security SOP reviews, and evidence-quality checks. If you have a system that needs a clearer handoff, a set of logs that needs a careful review, or a process that only one person knows by heart, [send me the scope and timeline](mailto:ccclivecyberverse@gmail.com). I want to leave you with work that your team can verify, use, and build on.
 
-### [Cyber Operations Portfolio](https://github.com/ced213gcg-design/cyber-operations-portfolio)
-Recruiter-facing hands-on artifacts covering SOC investigation, logs, incident response, threat hunting, Nmap reconnaissance, and defensive analysis.
-
-### [SOC Analyst Lab](https://github.com/ced213gcg-design/soc-analyst-lab)
-Foundational SOC investigation exercises and documentation.
-
-### [Network Defense Lab](https://github.com/ced213gcg-design/network-defense-lab)
-Network-defense concepts, suspicious-traffic reasoning, and defensive monitoring development.
-
-### [FreedomArchitect](https://github.com/ced213gcg-design/FreedomArchitect)
-Versioned workflow, evidence-routing, application-engine, and technical project-control architecture.
-
-### [Python Security Tools](https://github.com/ced213gcg-design/python-security-tools)
-Security-automation development area. Planned tools remain labeled as planned until code artifacts are published.
-
----
-
-## Education & Development
-
-- University of Phoenix — Cybersecurity studies in progress
-- Continuous authorized lab execution
-- Industry certification pathway in progress
-- U.S. Army veteran technical/operational discipline
-
----
-
-## Operating Standard
-
-`FACT BEFORE CLAIM → EVIDENCE → VALIDATION → DOCUMENTATION → CONTINUOUS IMPROVEMENT`
-
-- Structured execution
-- Evidence-based reasoning
-- Clear documentation
-- Defensive discipline
-- Honest separation of completed work from planned work
-
----
-
-## Current Mission
-
-Secure a cybersecurity/SOC role or paid apprenticeship that converts current education and lab capability into professional experience, employer-funded certification, and long-term defensive-security growth.
-
----
-
-<p align="center">
-  <b>Structured systems. Defensive analysis. Verified execution.</b>
-</p>
+> Here where discipline & focus is the standard. Excellence is not expected it’s embedded in the process of execution.
